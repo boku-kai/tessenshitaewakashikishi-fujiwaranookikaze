@@ -1,0 +1,79 @@
+{
+ "id": "w290",
+ "repo": "tessenshitaewakashikishi-fujiwaranookikaze",
+ "repository": "https://github.com/boku-kai/tessenshitaewakashikishi-fujiwaranookikaze",
+ "title": "鉄線下絵和歌色紙 (藤原興風)",
+ "writer": "松花堂昭乗",
+ "script": "仮名",
+ "era": "江戸初期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E8%8A%B1%E5%A0%82%E6%98%AD%E4%B9%97%E6%9B%B8%E3%83%BB%E4%BC%9D%E4%BF%B5%E5%B1%8B%E5%AE%97%E9%81%94%E4%B8%8B%E7%B5%B5_%E9%89%84%E7%B7%9A%E4%B8%8B%E7%B5%B5%E5%92%8C%E6%AD%8C%E8%89%B2%E7%B4%99_%E8%97%A4%E5%8E%9F%E8%88%88%E9%A2%A8-Poem_by_Fujiwara_no_Okikaze_with_Underpainting_of_Clematis_MET_DP270184.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/%E6%9D%BE%E8%8A%B1%E5%A0%82%E6%98%AD%E4%B9%97%E6%9B%B8%E3%83%BB%E4%BC%9D%E4%BF%B5%E5%B1%8B%E5%AE%97%E9%81%94%E4%B8%8B%E7%B5%B5_%E9%89%84%E7%B7%9A%E4%B8%8B%E7%B5%B5%E5%92%8C%E6%AD%8C%E8%89%B2%E7%B4%99_%E8%97%A4%E5%8E%9F%E8%88%88%E9%A2%A8-Poem_by_Fujiwara_no_Okikaze_with_Underpainting_of_Clematis_MET_DP270184.jpg",
+   "width": 1500,
+   "height": 2000,
+   "license": "CC0",
+   "artist": "Shōkadō Shōjō / Tawara Sōtatsu",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "Japan; Hanging scroll; Paintings",
+   "date": "early 17th centurydate QS:P571,+1650-00-00T00:00:00Z/7,P4241"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E8%8A%B1%E5%A0%82%E6%98%AD%E4%B9%97%E6%9B%B8%E3%83%BB%E4%BC%9D%E4%BF%B5%E5%B1%8B%E5%AE%97%E9%81%94%E4%B8%8B%E7%B5%B5_%E9%89%84%E7%B7%9A%E4%B8%8B%E7%B5%B5%E5%92%8C%E6%AD%8C%E8%89%B2%E7%B4%99_%E8%97%A4%E5%8E%9F%E8%88%88%E9%A2%A8-Poem_by_Fujiwara_no_Okikaze_with_Underpainting_of_Clematis_MET_DP270168.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/%E6%9D%BE%E8%8A%B1%E5%A0%82%E6%98%AD%E4%B9%97%E6%9B%B8%E3%83%BB%E4%BC%9D%E4%BF%B5%E5%B1%8B%E5%AE%97%E9%81%94%E4%B8%8B%E7%B5%B5_%E9%89%84%E7%B7%9A%E4%B8%8B%E7%B5%B5%E5%92%8C%E6%AD%8C%E8%89%B2%E7%B4%99_%E8%97%A4%E5%8E%9F%E8%88%88%E9%A2%A8-Poem_by_Fujiwara_no_Okikaze_with_Underpainting_of_Clematis_MET_DP270168.jpg",
+   "width": 687,
+   "height": 1927,
+   "license": "CC0",
+   "artist": "Shōkadō Shōjō / Tawara Sōtatsu",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "Japan; Hanging scroll; Paintings",
+   "date": "early 17th centurydate QS:P571,+1650-00-00T00:00:00Z/7,P4241"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Sh%C5%8Dkad%C5%8D_Sh%C5%8Dj%C5%8D_-_Poem_by_Fujiwara_no_Okikaze_with_Underpainting_of_Clematis_-_1979.407.2_-_Metropolitan_Museum_of_Art.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Sh%C5%8Dkad%C5%8D_Sh%C5%8Dj%C5%8D_-_Poem_by_Fujiwara_no_Okikaze_with_Underpainting_of_Clematis_-_1979.407.2_-_Metropolitan_Museum_of_Art.jpg",
+   "width": 1500,
+   "height": 2000,
+   "license": "Public domain",
+   "artist": "Shōkadō Shōjō",
+   "credit": "Metropolitan Museum of Art",
+   "description": "",
+   "date": "between 1600 and 1633date QS:P,+1650-00-00T00:00:00Z/7,P1319"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w290",
+   "title": "鉄線下絵和歌色紙 (藤原興風) (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E8%8A%B1%E5%A0%82%E6%98%AD%E4%B9%97%E6%9B%B8%E3%83%BB%E4%BC%9D%E4%BF%B5%E5%B1%8B%E5%AE%97%E9%81%94%E4%B8%8B%E7%B5%B5_%E9%89%84%E7%B7%9A%E4%B8%8B%E7%B5%B5%E5%92%8C%E6%AD%8C%E8%89%B2%E7%B4%99_%E8%97%A4%E5%8E%9F%E8%88%88%E9%A2%A8-Poem_by_Fujiwara_no_Okikaze_with_Underpainting_of_Clematis_MET_DP270184.jpg",
+   "credit": "Wikimedia Commons 「松花堂昭乗書・伝俵屋宗達下絵 鉄線下絵和歌色紙 藤原興風-Poem by Fujiwara no Okikaze with Underpainting of Clematis MET DP270184.jpg」 Shōkadō Shōjō / Tawara Sōtatsu / CC0",
+   "frames": [
+    {
+     "file": "books/cm-w290/images/001.jpg",
+     "thumb": "books/cm-w290/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 1500,
+     "height": 2000,
+     "rect": [
+      393,
+      726,
+      718,
+      822
+     ]
+    }
+   ]
+  }
+ ]
+}
